@@ -1,0 +1,15 @@
+Friday, 11 December 2026 at 05:25:19 pm,
+amount paid: ₹20000,
+price per gm: ₹10456,
+gold sold: 1.913 gm 
+
+Friday, 11 December 2026 at 05:26:30 pm,
+amount paid: ₹2000,
+price per gm: ₹10452,
+gold sold: 0.191 gm 
+
+Friday, 11 December 2026 at 05:28:56 pm,
+amount paid: ₹2009,
+price per gm: ₹9577,
+gold sold: 0.21 gm 
+
